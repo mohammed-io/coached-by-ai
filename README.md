@@ -1,4 +1,4 @@
-# Learn From AI
+# Coached By AI
 
 > Train yourself to gain the mental models of solving certain problems — with the power of AI.
 
