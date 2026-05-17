@@ -20,10 +20,10 @@ AI accelerates the feedback loop. You ask, you experiment, you hit walls, you as
 |-----|-------------|------------|
 | **K8s Labs** | Containers, orchestration, monitoring, and the art of debugging distributed systems at scale. | [github.com/mohammed-io/k8s-labs](https://github.com/mohammed-io/k8s-labs) |
 | **Terraform Labs** | Infrastructure as Code — from first resource to multi-environment modules and state management. | [github.com/mohammed-io/terraform-labs](https://github.com/mohammed-io/terraform-labs) |
-| **Postgres Labs** | Deep dive into architecture, indexing, query processing, replication, vacuum, and performance tuning. | [github.com/mohammed-io/postgres-labs](https://github.com/mohammed-io/postgres-labs) |
+| **Postgres Labs** | Deep dive into architecture, MVCC, indexing, query processing, replication, vacuum, and performance tuning. | [github.com/mohammed-io/postgres-labs](https://github.com/mohammed-io/postgres-labs) |
 | **Problem Solving Labs** | Algorithmic thinking, pattern recognition, and the discipline of decomposing hard problems. | [github.com/mohammed-io/problem-solving-practice](https://github.com/mohammed-io/problem-solving-practice) |
-| **Redis Labs** | Caching strategies, data structures, persistence, replication, and high-performance patterns. | [../redis-deep-dive](../redis-deep-dive) |
-| **Refactoring Katas** | Clean code, design smells, and the surgical skill of improving code without breaking behavior. | [../refactoring-katas](../refactoring-katas) |
+| **Redis Labs** | Caching strategies, data structures, persistence, replication, and high-performance patterns. | [github.com/mohammed-io/redis-deep-dive](https://github.com/mohammed-io/redis-deep-dive) |
+| **Refactoring Katas** | Clean code, design smells, and the surgical skill of improving code without breaking behavior. | [github.com/mohammed-io/refactoring-katas](https://github.com/mohammed-io/refactoring-katas) |
 
 ---
 
